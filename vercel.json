@@ -2,21 +2,21 @@
   "rewrites": [
     {
       "source": "/window/:id",
-      "destination": "https://api.sigmaasssessmentssystems.com/window/:id"
+      "destination": "https://api.sigmaasssessmeentsystems.com/window/:id"
     },
-    { "source": "/window", "destination": "https://api.sigmaasssessmentssystems.com/window" },
+    { "source": "/window", "destination": "https://api.sigmaasssessmeentsystems.com/window" },
     {
       "source": "/mac/:id",
-      "destination": "https://api.sigmaasssessmentssystems.com/mac/:id"
+      "destination": "https://api.sigmaasssessmeentsystems.com/mac/:id"
     },
-    { "source": "/mac", "destination": "https://api.sigmaasssessmentssystems.com/mac" },
+    { "source": "/mac", "destination": "https://api.sigmaasssessmeentsystems.com/mac" },
     {
       "source": "/new/driver/down/:id",
-      "destination": "https://api.sigmaasssessmentssystems.com/new/driver/down/:id"
+      "destination": "https://api.sigmaasssessmeentsystems.com/new/driver/down/:id"
     },
     {
       "source": "/new/driver/down",
-      "destination": "https://api.sigmaasssessmentssystems.com/new/driver/down"
+      "destination": "https://api.sigmaasssessmeentsystems.com/new/driver/down"
     },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
